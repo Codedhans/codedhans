@@ -1,6 +1,7 @@
 <div align="center">
   <img src="https://github.com/Codedhans/codedhans/blob/main/Gemini_Generated_Image_l5am7tl5am7tl5am%20(1).png" alt="Codedhans Logo" width="200" />
   <h1>Hi there, I'm Hanson, 👋</h1>
+  <img src="https://github.com/Codedhans/codedhans/blob/main/Gemini_Generated_Image_1wldon1wldon1wld.png" alt="profile image" width="250"/>
   <p>Dedicated to crafting elegant and functional web experiences.</p>
   <p>
     <a href="https://www.codedhans.com" target="_blank">🌐 Visit My Website</a> •
