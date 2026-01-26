@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/codedhans/repo-assets/main/codedhans-logo.png" alt="Codedhans Logo" width="150" />
+  <img src="https://github.com/Codedhans/codedhans/blob/main/Gemini_Generated_Image_l5am7tl5am7tl5am%20(1).png" alt="Codedhans Logo" width="150" />
   <h1>Hi there, I'm Hanson, 👋</h1>
   <p>Dedicated to crafting elegant and functional web experiences.</p>
   <p>
